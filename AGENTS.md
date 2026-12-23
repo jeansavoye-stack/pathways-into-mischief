@@ -7,3 +7,5 @@ For Jean's development sessions, consult his private Notion development referenc
 Keep game files, saved games, downloaded software and build products outside source control. Do not force-push shared history. The independently initialized local archive from December 2026 must not replace this repository's history.
 
 For these development sessions, automatically read the private Notion reference and project notes at the first request. Before each final work report, including blocked work, update the project notes and the reference handoff log, verify the write and report any access failure. Keep all handoff details private.
+
+When using Parallels, keep a separate clone inside the virtual machine, outside shared host folders. Record the guest architecture and test results in the private handoff notes.
